@@ -12,7 +12,12 @@ fixes which have since been incorporated in the alternative referenced above.
 
 -------
 
-[![GoDoc](https://godoc.org/github.com/grailbio/go-dicom?status.svg)](https://godoc.org/github.com/grailbio/go-dicom) [![Build Status](https://travis-ci.org/grailbio/go-dicom.svg?branch=master)](https://travis-ci.org/grailbio/go-dicom.svg?branch=master)
+This is Better Medicine's fork of the archived grailbio/go-dicom. Import it as
+`github.com/bettermedicine/go-dicom`. On top of the last upstream release it:
+
+- writes an element with its own VR when that differs from the dictionary's
+  (PixelPaddingValue may be US or SS);
+- accepts the `ISO_IR 6` character set.
 
 # DICOM parser in Go
 
