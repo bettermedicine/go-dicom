@@ -6,8 +6,8 @@ import (
 	"io/ioutil"
 	"log"
 
-	"github.com/grailbio/go-dicom"
-	"github.com/grailbio/go-dicom/dicomtag"
+	"github.com/bettermedicine/go-dicom"
+	"github.com/bettermedicine/go-dicom/dicomtag"
 )
 
 var (

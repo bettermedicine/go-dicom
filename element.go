@@ -8,9 +8,9 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/grailbio/go-dicom/dicomio"
-	"github.com/grailbio/go-dicom/dicomlog"
-	"github.com/grailbio/go-dicom/dicomtag"
+	"github.com/bettermedicine/go-dicom/dicomio"
+	"github.com/bettermedicine/go-dicom/dicomlog"
+	"github.com/bettermedicine/go-dicom/dicomtag"
 )
 
 const itemSeqGroup = 0xFFFE
